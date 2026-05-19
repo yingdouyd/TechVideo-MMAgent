@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment
+.env
+
+# Generated data and research outputs
+*.zip
+data/audio/
+data/frames/
+data/transcripts/
+data/features/
+data/outputs/
+data/*.sqlite
+data/raw_videos/
+
+# Keep metadata directory structure, but do not commit private datasets by default
+data/raw_metadata/*.csv
+!data/raw_metadata/.gitkeep
+!data/raw_videos/.gitkeep
+!data/audio/.gitkeep
+!data/frames/.gitkeep
+!data/transcripts/.gitkeep
+!data/features/.gitkeep
+!data/outputs/.gitkeep
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
